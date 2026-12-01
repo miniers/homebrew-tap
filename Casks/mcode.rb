@@ -1,9 +1,9 @@
 cask "mcode" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.2.40"
-  sha256 arm:   "6551c3d30355ae15b106038ad188fb323a589c38244f55b5953d0c2828be305e",
-         intel: "c36eb40df64e49f34aec93341d5f055a56801e845d63696f502af48fe48b2a64"
+  version "0.2.41"
+  sha256 arm:   "08f9775b3102f219a50e69c1b4f78ba2186485b7cec48ffedca0f3cea6b73bbe",
+         intel: "91ddbdb567babb6f9cf6c060c93651f760a74f3e990fac7b88656ba3b32731c5"
 
   url "https://github.com/miniers/MCode/releases/download/v#{version}/mcode-#{version}-#{arch}.dmg"
   name "MCode"
